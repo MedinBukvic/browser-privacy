@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser – privatlivspolitik</title>
+<style>
+/* VOICE: formal, calm memo. IDEA: a printed policy sheet. PICTURE: none; the text is the object.
+   COLOUR and TYPE: white and ink, one blue for links; Inter. LAYOUT: one centred column. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16181d,#e8e9ec);--mute:light-dark(#5b606b,#a1a5ae);--line:light-dark(#e3e5e9,#2a2c31);--acc:light-dark(#0a66d8,#5aa2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 64px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.08;margin:0 0 8px;text-wrap:balance;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:14px;margin:0 0 28px}
+.lead{font-size:18px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;margin:0 0 32px}
+h2{font-size:20px;line-height:1.25;margin:36px 0 8px}
+p,ul{margin:0 0 12px}ul{padding-left:20px}li{margin:4px 0}
+a{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 12px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td:first-child{font-weight:600;white-space:nowrap}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0 24px}
+.en h2{font-size:18px}
+@media(max-width:600px){td:first-child{white-space:normal}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
+</style>
+</head>
+<body>
+<main>
+<h1>Privatlivspolitik for Browser</h1>
+<p class="meta">Gælder appen Browser til Android (pakkenavn dk.kompas). Senest opdateret 6. december 2026.</p>
+
+<p class="lead">Browser indsamler ingen oplysninger om dig. Alt, hvad appen gemmer, bliver på din telefon, og intet sendes til udvikleren.</p>
+
+<h2>Det gemmer appen på din telefon</h2>
+<p>Disse oplysninger ligger kun i appens egen lagerplads på telefonen:</p>
+<ul>
+<li>Historik, bogmærker, favoritter og åbne faner.</li>
+<li>Indstillinger, fx søgemaskine og hvor adressefeltet sidder.</li>
+<li>Dine svar til websteder om placering, kamera og mikrofon.</li>
+<li>Gemte adgangskoder, hvis du vælger at gemme dem. De krypteres med AES-256 med en nøgle i telefonens sikre hardware (Android Keystore). Du skal bruge fingeraftryk, ansigt eller skærmlås for at se eller udfylde dem. Adgangskoderne er udeladt fra sikkerhedskopier.</li>
+<li>Cookies og andre data, som websteder selv gemmer, ligesom i enhver anden browser.</li>
+</ul>
+<p>Private faner gemmer hverken historik, cookies eller adgangskoder. Deres data slettes, når du lukker den sidste private fane.</p>
+<p>Du kan slette historik og webstedsdata under Indstillinger → Avanceret → Webstedsdata. Hvis du afinstallerer appen, slettes alt.</p>
+
+<h2>Det sendes til andre</h2>
+<p>Appen har ingen server og ingen konto, og den indeholder hverken reklamer, analyseværktøjer eller sporing. Appen sender kun noget ud af telefonen i disse tilfælde:</p>
+<table class="stack">
+<thead><tr><th>Hvad</th><th>Hvortil og hvorfor</th></tr></thead>
+<tbody>
+<tr><td>Websteder du besøger</td><td>Siderne hentes fra de websteder, du åbner. De ser din IP-adresse, ligesom i enhver browser.</td></tr>
+<tr><td>Søgninger og forslag</td><td>Det, du skriver i adressefeltet, sendes til den søgemaskine, du har valgt (Google, DuckDuckGo, Bing eller Ecosia). Forslagene kan slås fra under Indstillinger.</td></tr>
+<tr><td>Safe Browsing</td><td>Android System WebView tjekker adresser mod Googles liste over farlige websteder. Det kan slås fra under Indstillinger.</td></tr>
+<tr><td>Oversættelse</td><td>Kun når du vælger at oversætte en side: Adressen på siden sendes til Google Oversæt.</td></tr>
+<tr><td>Placering, kamera og mikrofon</td><td>Kun når et websted beder om det, og du har sagt ja. Data går direkte til det websted og ikke til udvikleren.</td></tr>
+<tr><td>Autoudfyldning</td><td>Hvis du bruger Google Adgangskodeadministrator eller en anden app til autoudfyldning, håndterer den app dine logins efter sine egne regler.</td></tr>
+</tbody>
+</table>
+<p>Disse tjenester behandler oplysningerne efter deres egne privatlivspolitikker.</p>
+
+<h2>Børn</h2>
+<p>Browser er ikke lavet til børn under 13 år og indsamler ikke bevidst oplysninger om nogen.</p>
+
+<h2>Ændringer</h2>
+<p>Hvis politikken ændres, opdateres datoen øverst på siden.</p>
+
+<h2>Kontakt</h2>
+<p>Har du spørgsmål, så skriv til den e-mailadresse, der står under "Kontakt udvikleren" på appens side i Google Play.</p>
+
+<hr>
+<section class="en" lang="en">
+<h2>Summary in English</h2>
+<p>Browser does not collect any personal data. History, bookmarks, tabs, settings and saved passwords stay on your phone only. Passwords are encrypted with AES-256 using a key held in the Android Keystore, and they are excluded from backups. The app has no server, no account, no ads, no analytics and no tracking. Data leaves the phone only to load the websites you visit, to send search suggestions to the search engine you choose, for Google Safe Browsing checks by Android System WebView, for Google Translate when you choose to translate a page, and for location, camera or microphone when a website asks and you allow it. To ask a question, use the "Contact developer" email on the app's Google Play page.</p>
+</section>
+</main>
+</body>
+</html>
